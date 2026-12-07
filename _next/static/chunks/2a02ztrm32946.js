@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,24810,a=>{"use strict";var b=a.i(78456),c=a.i(11577);a.s(["default",0,function(){let a=(0,b.useRouter)();return(0,c.useEffect)(()=>{a.replace("/amopis/projecten")},[a]),null}])}]);
