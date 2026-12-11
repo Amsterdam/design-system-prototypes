@@ -3,4 +3,4 @@
 :HL["/design-system-prototypes/_next/static/chunks/294vogk4cvfph.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"-igl56TXrInQNB4XLH2X0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"25U2ukZPABGYN1mN-K50J","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
